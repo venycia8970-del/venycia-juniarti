@@ -1,0 +1,206 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #15151d;
+    color: white;
+    transition: 0.3s;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    background: #20202c;
+    padding: 25px 20px;
+}
+
+.sidebar h2 {
+    color: #a78bfa;
+    margin-bottom: 40px;
+}
+
+.sidebar a {
+    display: block;
+    color: #aaa;
+    text-decoration: none;
+    padding: 14px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+    background: #713de5;
+    color: white;
+}
+
+.main {
+    flex: 1;
+    padding: 35px;
+    max-width: 1000px;
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #999;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: #22222f;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    color: #b69aff;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.avatar {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: #7845e8;
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+}
+
+.profile p {
+    color: #aaa;
+    margin-top: 5px;
+}
+
+.setting {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px solid #393947;
+    gap: 15px;
+}
+
+.setting:last-child {
+    border: none;
+}
+
+.setting p {
+    color: #999;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+select {
+    background: #353544;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 7px;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #8755f5;
+    cursor: pointer;
+}
+
+button {
+    background: #7545e8;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #916af5;
+}
+
+/* LIGHT MODE */
+
+body.light {
+    background: #f1f1f7;
+    color: #222;
+}
+
+body.light .sidebar,
+body.light .card {
+    background: white;
+}
+
+body.light .sidebar a {
+    color: #555;
+}
+
+body.light .sidebar a.active {
+    color: white;
+}
+
+body.light .setting {
+    border-color: #ddd;
+}
+
+body.light .setting p,
+body.light .profile p,
+body.light .subtitle {
+    color: #777;
+}
+
+body.light select {
+    background: #eee;
+    color: #222;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 12px;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        padding: 10px;
+    }
+
+    .main {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
